@@ -8,5 +8,7 @@ Gli appunti sono scritti con parole mie a partire dalle videolezioni del corso. 
 ## Lezioni
 | N. | Data | Argomento | Cartella |
 |---|---|---|---|
+| 01 | 28/09/2026 | Presentazione del corso, programmare nell'epoca dell'intelligenza artificiale, com'è fatto un calcolatore *(dalla videolezione, non ancora studiata)* | [01 LEZ UNIVERSITA'](<01%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 02 | 29/09/2026 | Storia dei sistemi di calcolo, bit e byte, ordini di grandezza, conversioni di base, esadecimale, complemento a 2 *(dalla videolezione, non ancora studiata)* | [02 LEZ UNIVERSITA'](<02%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 
-Ultimo aggiornamento: 2026-12-01
+Ultimo aggiornamento: 2026-12-05
