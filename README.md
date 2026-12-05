@@ -10,5 +10,13 @@ Gli appunti sono scritti con parole mie a partire dalle videolezioni del corso. 
 |---|---|---|---|
 | 01 | 28/09/2026 | Presentazione del corso, programmare nell'epoca dell'intelligenza artificiale, com'è fatto un calcolatore *(dalla videolezione, non ancora studiata)* | [01 LEZ UNIVERSITA'](<01%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 | 02 | 29/09/2026 | Storia dei sistemi di calcolo, bit e byte, ordini di grandezza, conversioni di base, esadecimale, complemento a 2 *(dalla videolezione, non ancora studiata)* | [02 LEZ UNIVERSITA'](<02%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 03 | 30/09/2026 | Rilevare l'overflow, esercizi sulle rappresentazioni, BCD e codice Gray, numeri reali in virgola mobile (IEEE 754) *(dalla videolezione, non ancora studiata)* | [03 LEZ UNIVERSITA'](<03%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 04 | 01/10/2026 | Codifica dei testi (tabella ASCII), dal sorgente all'eseguibile, algoritmi, programmazione strutturata, primo algoritmo: la potenza *(dalla videolezione, non ancora studiata)* | [04 LEZ UNIVERSITA'](<04%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 05 | 06/10/2026 | Traccia della computazione, costruire un algoritmo con il while, media con contatore e con sentinella, forma testuale, fattoriale, seno con lo sviluppo in serie *(dalla videolezione, non ancora studiata)* | [05 LEZ UNIVERSITA'](<05%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 06 | 07/10/2026 | Esercizi sugli algoritmi: conteggio dei voti, errori tipici, stile di programmazione, massimo di una sequenza, variabili flag *(dalla videolezione, non ancora studiata)* | [06 LEZ UNIVERSITA'](<06%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 07 | 08/10/2026 | Coerenza delle variabili, lettura di un numero da tastiera carattere per carattere, valore più vicino, primo e secondo massimo con i flag *(dalla videolezione, non ancora studiata)* | [07 LEZ UNIVERSITA'](<07%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 08 | 12/10/2026 | Prima l'algoritmo poi il C, divisione per sottrazioni successive, ciclo di sviluppo e test, primo programma C, printf e scanf, tipi di dato *(dalla videolezione, non ancora studiata)* | [08 LEZ UNIVERSITA'](<08%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 09 | 13/10/2026 | Costanti e stringhe, variabili locali, operatori del C (divisione intera, cast, logici, assegnazione, ++), strutture di controllo, prove intermedie, getchar *(dalla videolezione, non ancora studiata)* | [09 LEZ UNIVERSITA'](<09%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
+| 10 | 14/10/2026 | Sicurezza del software, word count con flag di stato, EOF, valori logici, ciclo for e operatore virgola (Fibonacci) *(dalla videolezione, non ancora studiata)* | [10 LEZ UNIVERSITA'](<10%20LEZ%20UNIVERSITA'/LEZIONE.md>) |
 
 Ultimo aggiornamento: 2026-12-05
